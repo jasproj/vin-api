@@ -32,7 +32,7 @@ from .vin_validator import validate_vin
 logger = logging.getLogger(__name__)
 
 _DECODE_URL = "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/{vin}?format=json"
-_RECALLS_URL = "https://api.nhtsa.dot.gov/recalls/recallsByVehicle"
+_RECALLS_URL = "https://api.nhtsa.gov/recalls/recallsByVehicle"
 
 # Timeout per upstream request
 _TIMEOUT = httpx.Timeout(connect=5.0, read=15.0, write=5.0, pool=5.0)
